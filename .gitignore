@@ -1,0 +1,35 @@
+# Python environments, caches and backups
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.bak
+*~
+.DS_Store
+Thumbs.db
+.env
+.env.*
+.cdsapirc
+.netrc
+
+# Local inputs and generated outputs
+/data/
+/DONNEES/
+/indices_network/
+/resultats*/
+/figures_finales/
+*.nc
+*.nc4
+*.grib
+*.grib2
+*.csv
+*.log
+
+# Submission files
+*.docx
+*.pdf
+*.tif
+*.tiff
+*.zip
+Soumission_PLOS_Climate/
